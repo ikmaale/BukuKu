@@ -1,12 +1,15 @@
 # BukuKu — Aplikasi Pencatatan Buku Pribadi
 
-| | |
-|---|---|
-| **Nama** | M IKMAL |
-| **NIM** | 0102523033 |
-| **Kelas** | IF23 A |
-| **Kelompok topik** | **A — Buku Bacaan** (digit NIM terakhir 3) |
-| **Link video** | _(isi tautan video penjelasan di sini)_ |
+Repository: https://github.com/ikmaale/BukuKu
+
+|                    |                                                                                    |
+|--------------------|------------------------------------------------------------------------------------|
+| **Nama**           | M IKMAL                                                                            |
+| **NIM**            | 0102523033                                                                         |
+| **Kelas**          | IF23 A                                                                             |
+| **Mata kuliah**    | Pemrograman Bergerak                                                               |
+| **Kelompok topik** | **A — Buku Bacaan** (digit NIM terakhir 3)                                         |
+| **Link video**     | https://drive.google.com/file/d/1fBknocF90cXITY6TG7TXG-sMJ0S_s4hk/view?usp=sharing |
 
 ## Deskripsi
 BukuKu adalah aplikasi Android untuk menyimpan daftar buku yang dimiliki atau ingin dibaca.
